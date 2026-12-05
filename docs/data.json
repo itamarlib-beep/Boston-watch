@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:06:03+00:00",
+  "updated_at": "2026-12-05T01:41:14+00:00",
   "sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
@@ -32,6 +32,27 @@
     }
   ],
   "matches": [
+    {
+      "id": "7348b78240e495407bb3",
+      "title": "מני זכר | מעורב | 2 שנים יש משהו בלב של מני שמחכה בשקט למישהו שיבין אותו בלי מילים. הוא כלב עדי",
+      "url": "https://yad4.co.il/animal/6a14443ed58a92feff673065",
+      "description": "מני זכר | מעורב | 2 שנים יש משהו בלב של מני שמחכה בשקט למישהו שיבין אותו בלי מילים. הוא כלב עדין ומהמם בצורה בלתי רגילה, כזה ... לפרטים",
+      "image": "https://yad4.s3.amazonaws.com/images/d6bfd843-f8e3-4da7-9dfa-8692e019e492.png",
+      "source": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
+      "first_seen": "2026-12-05T01:41:14+00:00",
+      "breed_score": 0.2395,
+      "top_breed": "toy terrier",
+      "top5": [
+        "toy terrier",
+        "Boston bull",
+        "French bulldog",
+        "Great Dane",
+        "basenji"
+      ],
+      "model": "MobileNetV3-Small ImageNet-1K",
+      "match_reason": "visual_candidate",
+      "listing_type": "adoption"
+    },
     {
       "id": "0d9f408e1172f40afcd6",
       "title": "פול ופולה זכר | אחר | 2 שנים פולו ופולה \nשני אמריקן בולי - אח ואחות \nמתוקים וחברותיים \nמאוד קשו",
@@ -216,11 +237,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-02T11:28:05+00:00",
-      "new": 0,
-      "sources_ok": 3
-    },
-    {
       "at": "2026-12-02T14:27:30+00:00",
       "new": 0,
       "sources_ok": 3
@@ -363,6 +379,11 @@
     {
       "at": "2026-12-05T00:06:03+00:00",
       "new": 0,
+      "sources_ok": 3
+    },
+    {
+      "at": "2026-12-05T01:41:14+00:00",
+      "new": 1,
       "sources_ok": 3
     }
   ],
