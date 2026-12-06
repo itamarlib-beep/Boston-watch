@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T22:58:47+00:00",
+  "updated_at": "2026-12-06T23:57:22+00:00",
   "sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
       "status": "ok",
-      "matches": 1,
+      "matches": 2,
       "cards_seen": 24,
       "cards_checked": 24,
       "images_scored": 24,
@@ -32,6 +32,27 @@
     }
   ],
   "matches": [
+    {
+      "id": "87a7550d1bb126efd2c4",
+      "title": "סקובי נקבה | מעורב | 6 חודשים הגורונת שהגיעה אלינו כמעט בלי פרווה, מחכה עכשיו לידיים שילטפו את",
+      "url": "https://yad4.co.il/animal/6af3a62d37f83a8b09082fec",
+      "description": "סקובי נקבה | מעורב | 6 חודשים הגורונת שהגיעה אלינו כמעט בלי פרווה, מחכה עכשיו לידיים שילטפו את הפרווה החדשה שלה.\nסקובי נמצאה לבדה ... לפרטים",
+      "image": "https://yad4.s3.amazonaws.com/images/75f7af56-b5da-4715-a355-97b07d26e1da.png",
+      "source": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
+      "first_seen": "2026-12-06T23:57:22+00:00",
+      "breed_score": 0.2548,
+      "top_breed": "Chihuahua",
+      "top5": [
+        "Chihuahua",
+        "Boston bull",
+        "toy terrier",
+        "basenji",
+        "Italian greyhound"
+      ],
+      "model": "MobileNetV3-Small ImageNet-1K",
+      "match_reason": "visual_candidate",
+      "listing_type": "adoption"
+    },
     {
       "id": "7348b78240e495407bb3",
       "title": "מני זכר | מעורב | 2 שנים יש משהו בלב של מני שמחכה בשקט למישהו שיבין אותו בלי מילים. הוא כלב עדי",
@@ -237,11 +258,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-05T14:56:56+00:00",
-      "new": 0,
-      "sources_ok": 3
-    },
-    {
       "at": "2026-12-05T15:59:10+00:00",
       "new": 0,
       "sources_ok": 3
@@ -384,6 +400,11 @@
     {
       "at": "2026-12-06T22:58:47+00:00",
       "new": 0,
+      "sources_ok": 3
+    },
+    {
+      "at": "2026-12-06T23:57:22+00:00",
+      "new": 1,
       "sources_ok": 3
     }
   ],
