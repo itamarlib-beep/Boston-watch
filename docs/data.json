@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:32:44+00:00",
+  "updated_at": "2026-12-07T08:57:00+00:00",
   "sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
@@ -32,6 +32,27 @@
     }
   ],
   "matches": [
+    {
+      "id": "abd20e074a140e642b7f",
+      "title": "חדש באתר סקארלט נקבה | אקיטה , מעורב, אחר | 11 חודשים סקארלט המדהימה! גורה עדינה, חכמה, מלאת אה",
+      "url": "https://yad4.co.il/animal/6b1042576f54c11f7b18937b",
+      "description": "חדש באתר סקארלט נקבה | אקיטה , מעורב, אחר | 11 חודשים סקארלט המדהימה! גורה עדינה, חכמה, מלאת אהבה. כזו שבאמת קשה לא להתאהב בה!\nהיא מחפשת משפחה אמיתית, כזו... לפרטים",
+      "image": "https://yad4.s3.amazonaws.com/images/37c9270b-74f9-428e-a40d-31c9ac869a3c.png",
+      "source": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
+      "first_seen": "2026-12-07T08:57:00+00:00",
+      "breed_score": 0.3383,
+      "top_breed": "Boston bull",
+      "top5": [
+        "Boston bull",
+        "toy terrier",
+        "Staffordshire bullterrier",
+        "Chihuahua",
+        "Cardigan"
+      ],
+      "model": "MobileNetV3-Small ImageNet-1K",
+      "match_reason": "visual_candidate",
+      "listing_type": "adoption"
+    },
     {
       "id": "87a7550d1bb126efd2c4",
       "title": "סקובי נקבה | מעורב | 6 חודשים הגורונת שהגיעה אלינו כמעט בלי פרווה, מחכה עכשיו לידיים שילטפו את",
@@ -258,11 +279,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-05T20:06:57+00:00",
-      "new": 0,
-      "sources_ok": 3
-    },
-    {
       "at": "2026-12-05T21:00:32+00:00",
       "new": 0,
       "sources_ok": 3
@@ -405,6 +421,11 @@
     {
       "at": "2026-12-07T06:32:44+00:00",
       "new": 0,
+      "sources_ok": 3
+    },
+    {
+      "at": "2026-12-07T08:57:00+00:00",
+      "new": 1,
       "sources_ok": 3
     }
   ],

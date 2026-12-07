@@ -222,14 +222,30 @@
       "model": "MobileNetV3-Small ImageNet-1K",
       "match_reason": "visual_candidate",
       "listing_type": "adoption"
+    },
+    "abd20e074a140e642b7f": {
+      "id": "abd20e074a140e642b7f",
+      "title": "חדש באתר סקארלט נקבה | אקיטה , מעורב, אחר | 11 חודשים סקארלט המדהימה! גורה עדינה, חכמה, מלאת אה",
+      "url": "https://yad4.co.il/animal/6b1042576f54c11f7b18937b",
+      "description": "חדש באתר סקארלט נקבה | אקיטה , מעורב, אחר | 11 חודשים סקארלט המדהימה! גורה עדינה, חכמה, מלאת אהבה. כזו שבאמת קשה לא להתאהב בה!\nהיא מחפשת משפחה אמיתית, כזו... לפרטים",
+      "image": "https://yad4.s3.amazonaws.com/images/37c9270b-74f9-428e-a40d-31c9ac869a3c.png",
+      "source": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
+      "first_seen": "2026-12-07T08:57:00+00:00",
+      "breed_score": 0.3383,
+      "top_breed": "Boston bull",
+      "top5": [
+        "Boston bull",
+        "toy terrier",
+        "Staffordshire bullterrier",
+        "Chihuahua",
+        "Cardigan"
+      ],
+      "model": "MobileNetV3-Small ImageNet-1K",
+      "match_reason": "visual_candidate",
+      "listing_type": "adoption"
     }
   },
   "history": [
-    {
-      "at": "2026-11-19T22:01:15+00:00",
-      "new": 0,
-      "sources_ok": 3
-    },
     {
       "at": "2026-11-19T22:59:41+00:00",
       "new": 0,
@@ -1724,9 +1740,14 @@
       "at": "2026-12-07T06:32:44+00:00",
       "new": 0,
       "sources_ok": 3
+    },
+    {
+      "at": "2026-12-07T08:57:00+00:00",
+      "new": 1,
+      "sources_ok": 3
     }
   ],
-  "last_run": "2026-12-07T06:32:44+00:00",
+  "last_run": "2026-12-07T08:57:00+00:00",
   "last_sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
@@ -1759,5 +1780,5 @@
     }
   ],
   "pending_email": {},
-  "last_email": "2026-12-06T23:57:22+00:00"
+  "last_email": "2026-12-07T08:57:00+00:00"
 }
