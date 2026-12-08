@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T04:23:46+00:00",
+  "updated_at": "2026-12-08T06:15:01+00:00",
   "sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
       "status": "ok",
-      "matches": 0,
+      "matches": 1,
       "cards_seen": 24,
       "cards_checked": 24,
       "images_scored": 24,
@@ -12,8 +12,8 @@
     },
     {
       "name": "Homeless — בוסטון טרייר למכירה",
-      "status": "error",
-      "detail": "Homeless advert rows could not be verified; inspect page structure"
+      "status": "ok",
+      "matches": 1
     },
     {
       "name": "Findog - adoption",
@@ -279,11 +279,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-06T11:59:54+00:00",
-      "new": 0,
-      "sources_ok": 3
-    },
-    {
       "at": "2026-12-06T13:14:16+00:00",
       "new": 0,
       "sources_ok": 3
@@ -427,6 +422,11 @@
       "at": "2026-12-08T04:23:46+00:00",
       "new": 0,
       "sources_ok": 2
+    },
+    {
+      "at": "2026-12-08T06:15:01+00:00",
+      "new": 0,
+      "sources_ok": 3
     }
   ],
   "email_configured": true,
