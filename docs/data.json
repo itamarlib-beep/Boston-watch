@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T11:18:44+00:00",
+  "updated_at": "2026-12-11T05:55:03+00:00",
   "sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
       "status": "ok",
-      "matches": 1,
+      "matches": 2,
       "cards_seen": 24,
       "cards_checked": 24,
       "images_scored": 24,
@@ -32,6 +32,27 @@
     }
   ],
   "matches": [
+    {
+      "id": "9026add757431e3c0de3",
+      "title": "חדש באתר קרן נקבה | מעורב | 2 שנים כלבה טובת לב ושובבה. מחפשת תשומת לב ומגע.\nחברותית מאוד לאנשי",
+      "url": "https://yad4.co.il/animal/6b1ad7ae6f54c11f7b884ba6",
+      "description": "חדש באתר קרן נקבה | מעורב | 2 שנים כלבה טובת לב ושובבה. מחפשת תשומת לב ומגע.\nחברותית מאוד לאנשים וילדים.\nמסתדרת בעיקר עם כלבים זכרים (פ... לפרטים",
+      "image": "https://yad4.s3.amazonaws.com/images/cbdd3972-7f77-47f1-8f14-18dbcdf45f3f.png",
+      "source": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
+      "first_seen": "2026-12-11T05:55:03+00:00",
+      "breed_score": 0.086,
+      "top_breed": "Staffordshire bullterrier",
+      "top5": [
+        "Staffordshire bullterrier",
+        "Great Dane",
+        "French bulldog",
+        "Boston bull",
+        "muzzle"
+      ],
+      "model": "MobileNetV3-Small ImageNet-1K",
+      "match_reason": "visual_candidate",
+      "listing_type": "adoption"
+    },
     {
       "id": "abd20e074a140e642b7f",
       "title": "חדש באתר סקארלט נקבה | אקיטה , מעורב, אחר | 11 חודשים סקארלט המדהימה! גורה עדינה, חכמה, מלאת אה",
@@ -279,11 +300,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-06T19:08:04+00:00",
-      "new": 0,
-      "sources_ok": 3
-    },
-    {
       "at": "2026-12-06T20:06:39+00:00",
       "new": 0,
       "sources_ok": 3
@@ -426,6 +442,11 @@
     {
       "at": "2026-12-10T11:18:44+00:00",
       "new": 0,
+      "sources_ok": 3
+    },
+    {
+      "at": "2026-12-11T05:55:03+00:00",
+      "new": 1,
       "sources_ok": 3
     }
   ],
