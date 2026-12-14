@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T21:39:16+00:00",
+  "updated_at": "2026-12-14T10:00:45+00:00",
   "sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
       "status": "ok",
-      "matches": 1,
+      "matches": 2,
       "cards_seen": 24,
       "cards_checked": 24,
       "images_scored": 24,
@@ -32,6 +32,27 @@
     }
   ],
   "matches": [
+    {
+      "id": "84cac4c8710072eee57f",
+      "title": "חדש באתר רוזי נקבה | מעורב | 1 חודשים רוזי מחפשת בית 🌹\n\nגורה מעורבת ומתוקה, בת חודש וקצת, שצפוי",
+      "url": "https://yad4.co.il/animal/6b1fac566f54c11f7bbcdba9",
+      "description": "חדש באתר רוזי נקבה | מעורב | 1 חודשים רוזי מחפשת בית 🌹\n\nגורה מעורבת ומתוקה, בת חודש וקצת, שצפויה להיות בינונית בגודלה בבגרותה.\n\nרוזי רק מ... לפרטים",
+      "image": "https://yad4.s3.amazonaws.com/images/8e2ef807-e54a-437b-a107-8dce9fe8aba9.png",
+      "source": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
+      "first_seen": "2026-12-14T10:00:45+00:00",
+      "breed_score": 0.1036,
+      "top_breed": "Shih-Tzu",
+      "top5": [
+        "Shih-Tzu",
+        "Border collie",
+        "Boston bull",
+        "collie",
+        "Old English sheepdog"
+      ],
+      "model": "MobileNetV3-Small ImageNet-1K",
+      "match_reason": "visual_candidate",
+      "listing_type": "adoption"
+    },
     {
       "id": "9026add757431e3c0de3",
       "title": "חדש באתר קרן נקבה | מעורב | 2 שנים כלבה טובת לב ושובבה. מחפשת תשומת לב ומגע.\nחברותית מאוד לאנשי",
@@ -300,11 +321,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-06T23:57:22+00:00",
-      "new": 1,
-      "sources_ok": 3
-    },
-    {
       "at": "2026-12-07T01:31:50+00:00",
       "new": 0,
       "sources_ok": 3
@@ -447,6 +463,11 @@
     {
       "at": "2026-12-13T21:39:16+00:00",
       "new": 0,
+      "sources_ok": 3
+    },
+    {
+      "at": "2026-12-14T10:00:45+00:00",
+      "new": 1,
       "sources_ok": 3
     }
   ],
