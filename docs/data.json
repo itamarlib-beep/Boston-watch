@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:47:47+00:00",
+  "updated_at": "2027-01-01T00:37:49+00:00",
   "sources": [
     {
       "name": "יד4 — מודעות כלבים כלליות (זיהוי תמונה)",
@@ -13,7 +13,7 @@
     {
       "name": "Homeless — בוסטון טרייר למכירה",
       "status": "error",
-      "detail": "HTTPSConnectionPool(host='www.homeless.co.il', port=443): Read timed out. (read timeout=25)"
+      "detail": "403 Client Error: Forbidden for url: https://www.homeless.co.il/pets/iNumber4=3328"
     },
     {
       "name": "Findog - adoption",
@@ -321,11 +321,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-23T17:18:59+00:00",
-      "new": 0,
-      "sources_ok": 3
-    },
-    {
       "at": "2026-12-23T22:58:23+00:00",
       "new": 0,
       "sources_ok": 3
@@ -467,6 +462,11 @@
     },
     {
       "at": "2026-12-31T18:47:47+00:00",
+      "new": 0,
+      "sources_ok": 2
+    },
+    {
+      "at": "2027-01-01T00:37:49+00:00",
       "new": 0,
       "sources_ok": 2
     }
